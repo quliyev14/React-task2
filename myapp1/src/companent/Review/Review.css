@@ -1,0 +1,43 @@
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 32px 0;
+  padding: 28px 24px;
+  background-color: #1e1626;
+  border-radius: 14px;
+}
+
+.review {
+  padding: 20px 24px;
+  background-color: #2a2034;
+  border-left: 4px solid #c8372d;
+  border-radius: 0 10px 10px 0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+}
+
+.review__list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.review__list p:nth-child(1) {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #f3ede2;
+}
+
+.review__list p:nth-child(2) {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #f2b544;
+}
+
+.review__list p:nth-child(3) {
+  margin: 0;
+  font-size: 13px;
+  color: #b9aec6;
+}

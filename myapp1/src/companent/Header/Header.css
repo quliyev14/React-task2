@@ -1,0 +1,50 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 36px;
+  background: linear-gradient(135deg, #2a2034 0%, #1a1222 100%);
+  color: #f3ede2;
+  border-bottom: 3px solid #f2b544;
+  border-radius: 0 0 14px 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.navbar h1 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #f3ede2;
+}
+
+.navbar__info {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.navbar__info span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: #c9bfd6;
+}
+
+.navbar__info span:first-child::before {
+  content: "📍";
+  font-size: 16px;
+}
+
+.navbar__info span:last-child {
+  padding: 8px 16px;
+  background: linear-gradient(135deg, #f7c85c, #e89f1c);
+  color: #1e1626;
+  font-size: 15px;
+  font-weight: 800;
+  border-radius: 999px;
+  box-shadow: 0 0 14px rgba(242, 181, 68, 0.45);
+}

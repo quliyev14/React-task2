@@ -1,0 +1,25 @@
+body {
+  display: block;
+  margin: 0;
+  background-color: #120d18;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+#root {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+  text-align: left;
+}
+
+.review__title {
+  margin: 40px 0 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #f3ede2;
+}
+
+.review__title + .reviews {
+  margin-top: 16px;
+}
